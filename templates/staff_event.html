@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% set dashboard_payload = none %}
+{% block title %}Add Event | Event Portal{% endblock %}
+{% block content %}
+<main class="auth-page">
+  <section class="form-container">
+    <p class="eyebrow">{{ current_user.name }}</p>
+    <h1>Event</h1>
+    <form method="post" class="simple-form">
+      <label>
+        <span>Event Name</span>
+        <input type="text" name="title" placeholder="Event Name" required>
+      </label>
+      <label>
+        <span>Date</span>
+        <input type="date" name="date" required>
+      </label>
+      <button class="primary-btn" type="submit">Submit</button>
+    </form>
+    <a class="text-link" href="{{ url_for('logout') }}">Back to login</a>
+  </section>
+</main>
+{% endblock %}

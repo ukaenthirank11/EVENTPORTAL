@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% set dashboard_payload = none %}
+{% block title %}Login | Event Portal{% endblock %}
+{% block content %}
+<main class="auth-page">
+  <section class="form-container login-panel">
+    <img class="portal-logo" src="{{ url_for('static', filename='icons/portal-icon.svg') }}" alt="">
+    <p class="eyebrow">Event Portal</p>
+    <h1>Login</h1>
+
+    <div class="role-switch" aria-label="Choose login type">
+      <button class="role-btn" type="button" data-role-switch="staff">Management</button>
+      <button class="role-btn is-active" type="button" data-role-switch="student">Student</button>
+    </div>
+
+    <form method="post" class="simple-form">
+      <input type="hidden" name="role" id="roleInput" value="student">
+      <label>
+        <span>Password</span>
+        <input type="password" id="passwordInput" name="password" placeholder="Password" required>
+      </label>
+      <button class="primary-btn" type="submit">Login</button>
+    </form>
+  </section>
+</main>
+{% endblock %}

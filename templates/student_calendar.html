@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Student Calendar | Event Portal{% endblock %}
+{% block content %}
+<main class="calendar-page">
+  <section class="calendar-container">
+    <header class="calendar-topbar">
+      <div>
+        <p class="eyebrow">Student</p>
+        <h1>Event Calendar</h1>
+      </div>
+      <a class="secondary-btn" href="{{ url_for('logout') }}">Logout</a>
+    </header>
+
+    <div class="calendar-header">
+      <button class="icon-btn" type="button" id="prevMonthBtn" aria-label="Previous month">&lt;</button>
+      <h2 id="month-year">{{ dashboard_payload.monthLabel }}</h2>
+      <button class="icon-btn" type="button" id="nextMonthBtn" aria-label="Next month">&gt;</button>
+    </div>
+
+    <div class="calendar-weekdays">
+      <span>Sun</span>
+      <span>Mon</span>
+      <span>Tue</span>
+      <span>Wed</span>
+      <span>Thu</span>
+      <span>Fri</span>
+      <span>Sat</span>
+    </div>
+    <div id="calendar-dates" class="calendar-dates"></div>
+  </section>
+</main>
+
+<div id="event-modal" class="modal" hidden>
+  <div class="modal-backdrop" data-modal-close></div>
+  <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="close-btn" type="button" data-modal-close aria-label="Close">X</button>
+    <h2 id="modal-title">Events</h2>
+    <div id="modal-body"></div>
+  </section>
+</div>
+{% endblock %}

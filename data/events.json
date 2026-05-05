@@ -1,0 +1,80 @@
+[
+  {
+    "id": "evt-orientation-001",
+    "title": "Campus Innovation Meetup",
+    "date": "2026-04-24",
+    "time": "10:30",
+    "location": "Main Auditorium",
+    "category": "Innovation",
+    "organizer": "Department of Computer Science",
+    "description": "A collaborative showcase of student projects, startup ideas, and faculty-led innovation labs.",
+    "audience": "Campus wide",
+    "registrationLink": "https://example.com/innovation-meetup",
+    "createdBy": "meera@staff.campus.edu"
+  },
+  {
+    "id": "evt-sports-002",
+    "title": "Inter-Department Sports Day",
+    "date": "2026-04-26",
+    "time": "08:00",
+    "location": "Central Ground",
+    "category": "Sports",
+    "organizer": "Physical Education Cell",
+    "description": "Track, football, and relay events across all academic departments with live score updates.",
+    "audience": "Students",
+    "registrationLink": "",
+    "createdBy": "arjun@faculty.campus.edu"
+  },
+  {
+    "id": "evt-cultural-003",
+    "title": "Twilight Cultural Fest",
+    "date": "2026-04-29",
+    "time": "17:30",
+    "location": "Open Air Theatre",
+    "category": "Culture",
+    "organizer": "Fine Arts Association",
+    "description": "Music, dance, theatre, and design performances in an open-air evening festival.",
+    "audience": "Campus wide",
+    "registrationLink": "https://example.com/cultural-fest",
+    "createdBy": "meera@staff.campus.edu"
+  },
+  {
+    "id": "evt-career-004",
+    "title": "Placement Readiness Workshop",
+    "date": "2026-05-03",
+    "time": "14:00",
+    "location": "Seminar Hall B",
+    "category": "Career",
+    "organizer": "Career Development Centre",
+    "description": "Resume clinics, mock interviews, and recruiter expectations for final-year students.",
+    "audience": "Final Year Students",
+    "registrationLink": "",
+    "createdBy": "arjun@faculty.campus.edu"
+  },
+  {
+    "id": "011d8955-50c3-441b-a799-62a4a30790e0",
+    "title": "RAC",
+    "date": "2026-05-09",
+    "time": "14:00",
+    "location": "Seminar Hall",
+    "category": "work shop",
+    "organizer": "RAC Members",
+    "description": "RAC Installation",
+    "audience": "All #rd Years",
+    "registrationLink": "",
+    "createdBy": "meera@staff.campus.edu"
+  },
+  {
+    "id": "9014005d-1238-4c71-bccb-dcbfd9ae7f95",
+    "title": "sdfg",
+    "date": "2026-05-11",
+    "time": "",
+    "location": "",
+    "category": "Event",
+    "organizer": "Ukaenthiran Uk",
+    "description": "",
+    "audience": "Campus",
+    "registrationLink": "",
+    "createdBy": "Ukaenthiran Uk"
+  }
+]

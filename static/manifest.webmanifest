@@ -1,0 +1,17 @@
+{
+  "name": "Event Portal",
+  "short_name": "EventPortal",
+  "description": "Simple management and student event calendar portal.",
+  "start_url": "/login",
+  "display": "standalone",
+  "background_color": "#eaf5ff",
+  "theme_color": "#007bff",
+  "icons": [
+    {
+      "src": "/static/icons/portal-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
